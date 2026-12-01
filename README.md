@@ -47,13 +47,6 @@
 
 !HTML5 !CSS3 !JavaScript !C !C++ !Git !GitHub
 
-📊 GitHub Statistics
-
-<p align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Rakeshtank07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rakeshtank07&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
 🔥 GitHub Contribution Streak
 
 <p align="center">
